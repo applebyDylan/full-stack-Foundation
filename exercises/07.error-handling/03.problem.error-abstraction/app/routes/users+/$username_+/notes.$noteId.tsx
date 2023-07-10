@@ -88,3 +88,5 @@ export const meta: V2_MetaFunction<
 		},
 	]
 }
+
+// 🐨 add an error boundary here that uses GeneralErrorBoundary and a statusHandler for 404

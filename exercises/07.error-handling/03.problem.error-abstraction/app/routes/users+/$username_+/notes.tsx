@@ -71,3 +71,5 @@ export default function NotesRoute() {
 		</div>
 	)
 }
+
+// 🐨 add an error boundary here that uses GeneralErrorBoundary and a statusHandler for 404

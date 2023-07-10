@@ -49,6 +49,7 @@ export const meta: V2_MetaFunction<typeof loader> = ({ data, params }) => {
 }
 
 export function ErrorBoundary() {
+	// 🐨 you can swap most of this stuff for GeneralErrorBoundary and a statusHandler for 404
 	const error = useRouteError()
 	const params = useParams()
 	console.error(error)
